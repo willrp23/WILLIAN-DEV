@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PH Multimarcas — encontre seu próximo carro. Confira nosso estoque e fale com a equipe.">
+  <title>PH MULTIMARCAS | Encontre seu próximo carro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>QUALIDADE, CONFIANÇA E BONS NEGÓCIOS</span><span>Atendimento personalizado <b>●</b></span></div>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="PH Multimarcas início">
+      <span class="brand-mark">PH</span><span class="brand-name">MULTI<span>MARCAS</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">Início</a><a href="#estoque">Estoque</a><a href="#sobre">A loja</a><a href="#financiamento">Financiamento</a>
+      <a class="nav-cta" href="#contato">Fale conosco <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><i></i> PH MULTIMARCAS</div>
+        <h1>Seu próximo carro.<br><em>Seu próximo capítulo.</em></h1>
+        <p>Encontre o veículo ideal para você com transparência, procedência e atendimento de quem entende de carro.</p>
+        <div class="hero-actions"><a class="btn btn-red" href="#estoque">Explorar veículos <span>↗</span></a><a class="btn btn-outline" href="#sobre">Conheça a loja</a></div>
+        <div class="hero-stats"><div><strong>100%</strong><small>Dedicação em cada negócio</small></div><div><strong>+</strong><small>Variedade de marcas e modelos</small></div></div>
+      </div>
+      <div class="hero-caption"><span>SELEÇÃO PH</span><span>VEÍCULOS COM PROCEDÊNCIA</span></div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span class="trust-icon">✓</span><p><b>Procedência</b><small>Veículos selecionados</small></p></div>
+      <div><span class="trust-icon">◇</span><p><b>Transparência</b><small>Negociação clara</small></p></div>
+      <div><span class="trust-icon">↗</span><p><b>Atendimento</b><small>Do seu jeito</small></p></div>
+      <div><span class="trust-icon">▣</span><p><b>Financiamento</b><small>Consulte condições</small></p></div>
+    </section>
+
+    <section class="section inventory" id="estoque">
+      <div class="section-heading">
+        <div><div class="eyebrow"><i></i> NOSSO ESTOQUE</div><h2>Encontre o seu <em>próximo carro.</em></h2></div>
+        <p>Uma seleção de veículos para diferentes estilos e momentos.</p>
+      </div>
+      <div class="filters">
+        <label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar por modelo, marca..."></label>
+        <select id="brandFilter"><option value="">Todas as marcas</option></select>
+        <select id="priceFilter"><option value="">Qualquer preço</option><option value="50000">Até R$ 50 mil</option><option value="80000">Até R$ 80 mil</option><option value="120000">Até R$ 120 mil</option><option value="200000">Até R$ 200 mil</option></select>
+        <select id="yearFilter"><option value="">Todos os anos</option><option value="2022">2022 ou mais novo</option><option value="2020">2020 ou mais novo</option><option value="2018">2018 ou mais novo</option></select>
+      </div>
+      <div class="results-line"><span id="resultsCount">0 veículos encontrados</span><span>Estoque PH Multimarcas</span></div>
+      <div class="car-grid" id="carGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Nenhum veículo encontrado</h3><p>Tente alterar os filtros da pesquisa.</p><button class="text-button" id="clearFilters">Limpar filtros</button></div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="about-image"><div class="image-label"><b>PH</b><span>MULTIMARCAS</span></div></div>
+      <div class="about-copy"><div class="eyebrow"><i></i> SOBRE A PH</div><h2>Mais que vender carros.<br><em>Realizar conquistas.</em></h2><p>Na PH Multimarcas, acreditamos que comprar um carro deve ser uma experiência segura e positiva. Por isso, buscamos oferecer variedade, clareza nas informações e um atendimento próximo em todas as etapas.</p><p>Venha conhecer nosso estoque e encontre uma opção que combine com você.</p><a class="btn btn-red" href="#contato">Converse com nossa equipe <span>↗</span></a></div>
+    </section>
+
+    <section class="section finance" id="financiamento">
+      <div class="finance-copy"><div class="eyebrow"><i></i> PLANEJE SUA COMPRA</div><h2>Seu carro novo<br>começa com um <em>plano.</em></h2><p>Simule valores aproximados e converse com nossa equipe para conhecer as opções de financiamento disponíveis.</p><div class="finance-note">A simulação é estimativa e não representa proposta ou aprovação de crédito.</div></div>
+      <div class="calculator">
+        <h3>Simule seu financiamento</h3>
+        <label>Valor do veículo <div class="money-input"><span>R$</span><input id="vehicleValue" type="number" min="1" value="75000"></div></label>
+        <label>Entrada <div class="money-input"><span>R$</span><input id="downPayment" type="number" min="0" value="15000"></div></label>
+        <label>Prazo <select id="months"><option value="24">24 meses</option><option value="36">36 meses</option><option value="48" selected>48 meses</option><option value="60">60 meses</option></select></label>
+        <label>Taxa mensal estimada <div class="money-input"><input id="interest" type="number" min="0" max="10" step="0.1" value="1.8"><span>%</span></div></label>
+        <div class="estimate"><small>Parcela mensal estimada</small><strong id="monthlyPayment">R$ 0,00</strong><span id="financePrincipal">Valor financiado: R$ 0,00</span></div>
+        <button class="btn btn-red btn-full" id="financeWhatsapp">Consultar condições no WhatsApp ↗</button>
+      </div>
+    </section>
+
+    <section class="contact" id="contato"><div><div class="eyebrow"><i></i> VAMOS CONVERSAR?</div><h2>O carro certo está<br><em>mais perto do que você imagina.</em></h2><p>Fale com a PH Multimarcas e tire suas dúvidas.</p></div><a class="btn btn-light" id="contactWhatsapp" href="#" target="_blank" rel="noopener">Falar pelo WhatsApp <span>↗</span></a></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-mark">PH</span><span class="brand-name">MULTI<span>MARCAS</span></span></a><p>Qualidade, confiança e bons negócios.</p><div class="footer-bottom"><span>© <span id="yearNow"></span> PH Multimarcas. Todos os direitos reservados.</span><button class="admin-link" id="adminOpen">Acesso administrativo</button></div></footer>
+
+  <a class="whatsapp-float" id="floatWhatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+  <div class="modal-backdrop" id="adminModal" hidden>
+    <div class="modal admin-modal"><button class="modal-close" data-close="adminModal">×</button><div class="eyebrow"><i></i> ÁREA RESTRITA</div><h2>Painel administrativo</h2>
+      <div id="loginPanel"><p class="muted">Entre para gerenciar os veículos do catálogo.</p><label>Senha de acesso<input type="password" id="adminPassword" placeholder="Digite a senha"></label><button class="btn btn-red btn-full" id="loginButton">Entrar</button><small class="hint">Senha inicial: <b>ph2026</b> — altere no arquivo script.js antes de publicar.</small><p class="error" id="loginError"></p></div>
+      <div id="dashboard" hidden><div class="dashboard-top"><span id="adminCount">0 veículos cadastrados</span><button class="btn btn-red" id="newCarButton">+ Novo veículo</button></div><div id="adminList" class="admin-list"></div><button class="btn btn-outline dark-outline btn-full" id="logoutButton">Sair do painel</button></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="carModal" hidden>
+    <div class="modal car-form-modal"><button class="modal-close" data-close="carModal">×</button><div class="eyebrow"><i></i> ESTOQUE PH</div><h2 id="formTitle">Cadastrar veículo</h2>
+      <form id="carForm" class="car-form">
+        <input type="hidden" id="carId">
+        <label>Marca<input id="carBrand" required placeholder="Ex.: Volkswagen"></label>
+        <label>Modelo<input id="carModel" required placeholder="Ex.: Golf Comfortline"></label>
+        <label>Ano<input id="carYear" required type="number" min="1950" max="2035" placeholder="2022"></label>
+        <label>Preço (R$)<input id="carPrice" required type="number" min="1" placeholder="89900"></label>
+        <label>Quilometragem<input id="carKm" type="number" min="0" placeholder="45000"></label>
+        <label>Câmbio<select id="carTransmission"><option>Automático</option><option>Manual</option><option>CVT</option></select></label>
+        <label>Combustível<input id="carFuel" placeholder="Flex"></label>
+        <label>Imagem (URL)<input id="carImage" type="url" placeholder="https://..."></label>
+        <label class="full-field">Descrição<textarea id="carDescription" rows="3" placeholder="Detalhes e opcionais do veículo"></textarea></label>
+        <div class="form-actions full-field"><button type="button" class="btn btn-outline dark-outline" data-close="carModal">Cancelar</button><button class="btn btn-red" type="submit">Salvar veículo</button></div>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
